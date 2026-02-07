@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Database
+issues.db
+
+# Environment
+.env
+
+# OS
+.DS_Store

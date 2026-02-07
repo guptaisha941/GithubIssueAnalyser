@@ -1,0 +1,1 @@
+"""GithubIssueAnalyser application package."""
